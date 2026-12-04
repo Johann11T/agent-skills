@@ -29,22 +29,71 @@ agent-skills/
 └── README.md
 ```
 
-## Installation
+## Install as a Plugin (Recommended)
 
-### Claude Code
+### Claude Code (per skill or full collection)
 
-Add this repository as a marketplace once, then install individual skills:
+Add this repository as a marketplace once, then install either a single skill or the full collection:
 
 ```bash
 claude plugin marketplace add Johann11T/agent-skills
+
+# Single skill
 claude plugin install web-research@johann-skills
+
+# Or full collection
+claude plugin install all-skills@johann-skills
 ```
 
 Or in a single command (Claude Code v2.1.292+):
 
 ```bash
+# Single skill
 claude plugin install web-research --marketplace Johann11T/agent-skills
+
+# Or full collection
+claude plugin install all-skills --marketplace Johann11T/agent-skills
 ```
+
+Update later:
+
+```bash
+claude plugin update web-research@johann-skills
+# or
+claude plugin update all-skills@johann-skills
+```
+
+### OpenAI Codex (full collection)
+
+> Installs all skills in this repository as one plugin bundle. To install only a single skill, see [Install as a Standalone Skill](#install-as-a-standalone-skill) below.
+
+```bash
+codex plugin marketplace add Johann11T/agent-skills
+```
+
+Then enable/install `johann-agent-skills` from the Plugins Directory in Codex / ChatGPT Desktop.
+
+Update later:
+
+```bash
+codex plugin marketplace upgrade johann-skills
+```
+
+### Antigravity (full collection)
+
+> Installs all skills in this repository as one plugin bundle. To install only a single skill, see [Install as a Standalone Skill](#install-as-a-standalone-skill) below.
+
+```bash
+agy plugin install https://github.com/Johann11T/agent-skills
+```
+
+Update later by re-running the same command.
+
+---
+
+## Install as a Standalone Skill
+
+Use this if you only want a single skill.
 
 ### Claude Desktop / claude.ai
 
@@ -52,37 +101,23 @@ claude plugin install web-research --marketplace Johann11T/agent-skills
 2. Enable **Code Execution** under **Settings > Capabilities**.
 3. Upload the `.zip` under **Customize > Skills**.
 
-### OpenAI Codex (CLI & Desktop)
+### OpenAI Codex
 
-**As a plugin marketplace:**
-
-```bash
-codex plugin marketplace add Johann11T/agent-skills
-# To pull updates later:
-codex plugin marketplace upgrade johann-skills
-```
-
-Then enable/install `johann-agent-skills` from the Plugins Directory in Codex / ChatGPT Desktop.
-
-**As an individual skill:**
+Using the built-in `$skill-installer`:
 
 ```text
 $skill-installer install https://github.com/Johann11T/agent-skills/tree/main/skills/web-research
 ```
 
-Or copy `skills/<skill-name>/` manually into:
-- Global: `~/.codex/skills/<skill-name>/`
-- Project: `.codex/skills/<skill-name>/`
+Or copy `skills/<skill-name>/` into `~/.codex/skills/<skill-name>/` (global) or `.codex/skills/<skill-name>/` (project).
 
 ### Antigravity
 
-Install as a plugin in one command:
+Copy `skills/<skill-name>/` into `~/.gemini/config/skills/<skill-name>/` (global) or `.agents/skills/<skill-name>/` (project).
 
-```bash
-agy plugin install https://github.com/Johann11T/agent-skills
-```
+### Claude Code
 
-Or install as a skill (copy/symlink `skills/<skill-name>/` into `~/.gemini/config/skills/` or `.agents/skills/`, or point `~/.gemini/config/skills.json` at a local clone of `skills/`).
+Copy `skills/<skill-name>/` into `~/.claude/skills/<skill-name>/` (global) or `.claude/skills/<skill-name>/` (project).
 
 ## License
 

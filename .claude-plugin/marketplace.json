@@ -6,6 +6,15 @@
   },
   "plugins": [
     {
+      "name": "all-skills",
+      "description": "Full collection of all Agent Skills in this repository.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/web-research"
+      ]
+    },
+    {
       "name": "web-research",
       "description": "Hybrid web search and page extraction strategy combining native web search, SearXNG MCP, and Firecrawl MCP.",
       "source": "./",
