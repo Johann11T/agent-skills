@@ -1,0 +1,17 @@
+{
+  "name": "johann-skills",
+  "owner": {
+    "name": "Johann"
+  },
+  "plugins": [
+    {
+      "name": "web-research",
+      "description": "Hybrid web search and page extraction strategy combining native web search, SearXNG MCP, and Firecrawl MCP.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/web-research"
+      ]
+    }
+  ]
+}
