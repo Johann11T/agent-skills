@@ -1,0 +1,20 @@
+{
+  "name": "johann-skills",
+  "interface": {
+    "displayName": "Johann Agent Skills"
+  },
+  "plugins": [
+    {
+      "name": "johann-agent-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

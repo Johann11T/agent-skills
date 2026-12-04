@@ -1,0 +1,12 @@
+{
+  "name": "johann-agent-skills",
+  "version": "1.0.0",
+  "description": "Reusable Agent Skills collection, including hybrid web research across native search, SearXNG MCP, and Firecrawl MCP.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Johann Agent Skills",
+    "shortDescription": "Reusable Agent Skills collection",
+    "developerName": "Johann",
+    "category": "Productivity"
+  }
+}
