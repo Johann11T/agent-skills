@@ -1,5 +1,6 @@
 {
   "name": "johann-skills",
+  "description": "Personal collection of reusable Agent Skills.",
   "owner": {
     "name": "Johann"
   },
