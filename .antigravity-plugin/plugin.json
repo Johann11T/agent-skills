@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "johann-agent-skills",
   "displayName": "Johann Agent Skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Reusable Agent Skills collection, including hybrid web research across native search, SearXNG MCP, and Firecrawl MCP.",
   "author": {
     "name": "Johann"
